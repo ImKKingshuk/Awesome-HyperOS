@@ -89,6 +89,7 @@
 - [HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)
 - [LLions HyperOS Mods](https://t.me/llionsmods)
 - [Satan HyperOS Mods](https://t.me/SatanModss)
+- [HyperOS Lab](https://github.com/mchipta/HyperOS-Lab-Android) — LSPosed module for HyperOS with an iPhone-style App Library, glass dock, and gesture indicator.
 
 ## Rooting Tools
 
