@@ -89,6 +89,7 @@
 - [HyperCeiler](https://github.com/ReChronoRain/HyperCeiler)
 - [LLions HyperOS Mods](https://t.me/llionsmods)
 - [Satan HyperOS Mods](https://t.me/SatanModss)
+- [Hyper120](https://github.com/Rohan-Reyes/Hyper120) - Unlock 90/120/144Hz per app/game on HyperOS & MIUI without root using PowerKeeper's Joyose override broadcast (GPL-3.0)
 
 ## Rooting Tools
 
